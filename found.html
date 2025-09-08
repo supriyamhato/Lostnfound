@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <section id="report-found">
+      <h2>Report a Found Item</h2>
+      <p class="subtitle">Create a <strong>FOUND</strong> post. Keep one verifying detail private to screen claims.</p>
+
+      <form class="form" method="post" action="#" aria-label="Report Found Item">
+        <div class="row">
+          <div>
+            <label for="found-title">Item Title</label>
+            <input id="found-title" name="title" placeholder="e.g., iPhone 13 Blue" required />
+          </div>
+          <div>
+            <label for="found-category">Category</label>
+            <select id="found-category" name="category" required>
+              <option value="">Select category</option>
+              <option>Wallet</option>
+              <option>Electronics</option>
+              <option>Bag</option>
+              <option>Clothing</option>
+              <option>Keys</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="found-date">Date Found</label>
+            <input id="found-date" name="date" type="date" required />
+          </div>
+          <div>
+            <label for="found-location">Found At</label>
+            <input id="found-location" name="location" placeholder="e.g., Cafeteria counter" required />
+          </div>
+        </div>
+        <div>
+          <label for="found-desc">Description</label>
+          <textarea id="found-desc" name="description" placeholder="Color, brand, condition…" required></textarea>
+        </div>
+        <div class="row">
+          <div>
+            <label for="keeper">Currently With</label>
+            <input id="keeper" name="keeper" placeholder="Your name / office name" required />
+          </div>
+          <div>
+            <label for="pickup">Pickup Instructions</label>
+            <input id="pickup" name="pickup" placeholder="Timings, desk number…" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="found-email">Contact Email</label>
+            <input id="found-email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div>
+            <label for="verifier">Private Verifier Hint <span class="pill">keep secret</span></label>
+            <input id="verifier" name="verifier" placeholder="e.g., wallpaper photo subject" />
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn" type="submit">Submit Found Report</button>
+          <button class="btn secondary" type="reset">Reset</button>
+          <span class="hint">We recommend handing electronics to the admin/security desk after 48 hours.</span>
+        </div>
+      </form>
+    </section>
+    
+</body>
+</html>

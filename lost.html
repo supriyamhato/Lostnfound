@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<input id="lost-title" name="title" placeholder="e.g., Black Wallet" required />
+</div>
+<div>
+<label for="lost-category">Category</label>
+<select id="lost-category" name="category" required>
+<option value="">Select category</option>
+<option>Wallet</option>
+<option>Electronics</option>
+<option>Bag</option>
+<option>Clothing</option>
+<option>Keys</option>
+<option>Other</option>
+</select>
+</div>
+</div>
+<div class="row">
+<div>
+<label for="lost-date">Date Lost</label>
+<input id="lost-date" name="date" type="date" required />
+</div>
+<div>
+<label for="lost-location">Last Seen Location</label>
+<input id="lost-location" name="location" placeholder="e.g., Main Library entrance" required />
+</div>
+</div>
+<div>
+<label for="lost-desc">Description</label>
+<textarea id="lost-desc" name="description" placeholder="Brand, color, unique marks…" required></textarea>
+</div>
+<div class="row">
+<div>
+<label for="contact-name">Your Name</label>
+<input id="contact-name" name="name" placeholder="Full name" required />
+</div>
+<div>
+<label for="contact-email">Contact Email</label>
+<input id="contact-email" name="email" type="email" placeholder="you@example.com" required />
+</div>
+</div>
+<div class="actions">
+<button class="btn" type="submit">Submit Lost Report</button>
+<button class="btn secondary" type="reset">Reset</button>
+<span class="hint">Tip: Don’t include private info (like full ID numbers) in public posts.</span>
+</div>
+</form>
+</section>
+</body>
+</html>
